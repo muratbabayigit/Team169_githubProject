@@ -5,5 +5,9 @@ public class Ortak {
 
         System.out.println("Java Candir");
         System.out.println("ortalık karışacak vaziyet alın");
+        System.out.println("Bu da Ahmet hocadan 7.satir");
+
+        
+
     }
 }
