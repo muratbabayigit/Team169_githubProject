@@ -4,5 +4,6 @@ public class Ortak {
         System.out.println("ne yaparsan yap AŞK ile yap");
 
         System.out.println("Java Candir");
+        System.out.println("Bu da Ahmet hocadan 7.satir");
     }
 }
