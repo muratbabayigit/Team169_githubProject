@@ -4,5 +4,6 @@ public class Ortak {
         System.out.println("ne yaparsan yap AŞK ile yap");
 
         System.out.println("Java Candir");
+        System.out.println("ortalık karışacak vaziyet alın");
     }
 }
